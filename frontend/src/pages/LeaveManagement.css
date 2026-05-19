@@ -1,0 +1,84 @@
+.leave-container {
+  padding: 30px;
+  min-height: 100vh;
+  background: #f4f6f9;
+}
+
+.leave-container h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.leave-table {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  overflow-x: auto;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th {
+  background-color: #25D366;
+  color: white;
+  padding: 15px;
+}
+
+table td {
+  text-align: center;
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.status {
+  padding: 6px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.pending {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.approved {
+  background-color: #d4edda;
+  color: green;
+}
+
+.rejected {
+  background-color: #f8d7da;
+  color: red;
+}
+
+.approve-btn {
+  border: none;
+  padding: 8px 15px;
+  background: green;
+  color: white;
+  margin-right: 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.reject-btn {
+  border: none;
+  padding: 8px 15px;
+  background: red;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.approve-btn:hover {
+  opacity: 0.8;
+}
+
+.reject-btn:hover {
+  opacity: 0.8;
+}

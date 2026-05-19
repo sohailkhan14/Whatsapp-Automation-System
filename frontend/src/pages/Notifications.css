@@ -1,0 +1,74 @@
+.notification-container{
+padding:30px;
+background:#f5f7fa;
+min-height:100vh;
+}
+
+.notification-container h1{
+margin-bottom:30px;
+color:#333;
+}
+
+.notification-table{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0px 4px 10px rgba(0,0,0,0.1);
+overflow-x:auto;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th{
+background:#25D366;
+color:white;
+padding:15px;
+}
+
+td{
+padding:15px;
+text-align:center;
+border-bottom:1px solid #ddd;
+}
+
+tr:hover{
+background:#f9f9f9;
+}
+
+.sent{
+background:#d4edda;
+color:green;
+padding:6px 12px;
+border-radius:20px;
+}
+
+.pending{
+background:#fff3cd;
+color:orange;
+padding:6px 12px;
+border-radius:20px;
+}
+
+.failed{
+background:#f8d7da;
+color:red;
+padding:6px 12px;
+border-radius:20px;
+}
+
+.notify-btn{
+border:none;
+padding:10px 15px;
+background:#25D366;
+color:white;
+border-radius:8px;
+cursor:pointer;
+font-size:14px;
+}
+
+.notify-btn:hover{
+background:#1fa855;
+}

@@ -1,0 +1,70 @@
+.project-container {
+  padding: 30px;
+  background-color: #f4f6f9;
+  min-height: 100vh;
+}
+
+.project-container h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.project-table {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  overflow-x: auto;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th {
+  background-color: #25D366;
+  color: white;
+  padding: 15px;
+}
+
+table td {
+  padding: 15px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.completed {
+  background-color: #d4edda;
+  color: green;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+.progress {
+  background-color: #cce5ff;
+  color: blue;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+.pending {
+  background-color: #fff3cd;
+  color: orange;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+.reminder-btn {
+  border: none;
+  padding: 10px 15px;
+  background-color: #25D366;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.reminder-btn:hover {
+  opacity: 0.8;
+}

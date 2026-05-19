@@ -1,0 +1,86 @@
+.candidate-container {
+  padding: 30px;
+  min-height: 100vh;
+  background-color: #f4f6f9;
+}
+
+.candidate-container h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.candidate-table {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  overflow-x: auto;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th {
+  background: #25D366;
+  color: white;
+  padding: 15px;
+}
+
+table td {
+  text-align: center;
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.status {
+  padding: 6px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.pending {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.shortlisted {
+  background-color: #d4edda;
+  color: green;
+}
+
+.rejected {
+  background-color: #f8d7da;
+  color: red;
+}
+
+.shortlist-btn,
+.reject-btn,
+.whatsapp-btn {
+  border: none;
+  padding: 10px 15px;
+  color: white;
+  border-radius: 5px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.shortlist-btn {
+  background-color: green;
+}
+
+.reject-btn {
+  background-color: red;
+}
+
+.whatsapp-btn {
+  background-color: #25D366;
+}
+
+.shortlist-btn:hover,
+.reject-btn:hover,
+.whatsapp-btn:hover {
+  opacity: 0.8;
+}
