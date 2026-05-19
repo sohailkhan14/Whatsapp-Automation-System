@@ -1,4 +1,4 @@
-6. WhatsApp Automation System (NEW)
+ #WhatsApp Automation System (NEW)
 
 Complete system integration with WhatsApp notifications.
 
